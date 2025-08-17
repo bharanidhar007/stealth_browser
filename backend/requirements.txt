@@ -1,0 +1,8 @@
+Django>=4.2
+djangorestframework
+celery[redis]
+redis>=5
+undetected-chromedriver
+selenium>=4.21
+python-dotenv
+gunicorn

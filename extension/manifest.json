@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Campaign Automator",
+  "version": "0.1.0",
+  "permissions": ["storage", "alarms", "scripting", "tabs"],
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "background": { "service_worker": "sw.js" },
+  "action": { "default_popup": "popup.html" },
+  "content_scripts": [{
+    "matches": ["https://*/*", "http://*/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
